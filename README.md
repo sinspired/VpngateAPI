@@ -1,3 +1,3 @@
 # VpngateAPI
 
-The servers.csv file was last updated at 2026-12-22 10:42:55 UTC+8.
+The servers.csv file was last updated at 2026-12-22 18:13:50 UTC+8.
